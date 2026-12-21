@@ -1,163 +1,588 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GokulaKrishna | Portfolio</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Gokul Krishna | Developer Portfolio</title>
+
+    <meta name="description"
+          content="Personal portfolio of Gokul Krishna, ECE student and aspiring software developer.">
 
     <style>
-        body {
-            font-family: Arial, sans-serif;
+
+        /* BASIC SETTINGS */
+
+        * {
             margin: 0;
-            background: #f4f6f9;
-            color: #222;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
         }
 
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* NAVIGATION BAR */
+
         header {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 30px;
+            background: #111c32;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #263650;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 25px;
+            font-weight: bold;
         }
 
         nav {
-            background: #2563eb;
-            padding: 15px;
-            text-align: center;
+            display: flex;
+            gap: 25px;
         }
 
         nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
+            color: #e2e8f0;
+            font-size: 15px;
+            transition: 0.3s;
         }
 
-        section {
-            padding: 30px;
-            margin: 20px;
-            background: white;
-            border-radius: 10px;
+        nav a:hover {
+            color: #38bdf8;
         }
+
+        /* HOME SECTION */
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background:
+                radial-gradient(circle at top,
+                #1e3a8a 0%, #0b1120 65%);
+        }
+
+        .profile {
+            max-width: 750px;
+        }
+
+        .profile-img {
+            width: 145px;
+            height: 145px;
+            background: #1d4ed8;
+            border: 4px solid #38bdf8;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 48px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .home h3 {
+            color: #38bdf8;
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 7px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+            transform: translateY(-3px);
+        }
+
+        /* COMMON SECTION */
+
+        section:not(.home) {
+            padding: 75px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #38bdf8;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        /* ABOUT SECTION */
+
+        .about-box {
+            max-width: 850px;
+            margin: auto;
+            background: #172337;
+            padding: 35px;
+            border-radius: 12px;
+            border: 1px solid #263650;
+        }
+
+        .about-box p {
+            color: #cbd5e1;
+            text-align: justify;
+        }
+
+        /* SKILLS SECTION */
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+        }
+
+        .skill {
+            background: #172337;
+            border: 1px solid #334155;
+            color: #e2e8f0;
+            padding: 18px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            background: #1e40af;
+            transform: translateY(-5px);
+        }
+
+        /* PROJECT SECTION */
 
         .projects {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
         }
 
         .card {
-            background: #e0e7ff;
-            padding: 20px;
-            flex: 1;
-            min-width: 180px;
-            border-radius: 10px;
+            background: #172337;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #263650;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #38bdf8;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background: #1e3a5f;
+            color: #7dd3fc;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact-box {
+            max-width: 600px;
+            margin: auto;
+            background: #172337;
+            padding: 35px;
+            border-radius: 12px;
+            border: 1px solid #263650;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
         }
 
         input, textarea {
-            width: 95%;
-            padding: 10px;
-            margin: 8px 0;
+            width: 100%;
+            padding: 13px;
+            background: #0b1120;
+            color: white;
+            border: 1px solid #475569;
+            border-radius: 6px;
+            font-family: Arial, sans-serif;
+        }
+
+        input:focus, textarea:focus {
+            outline: 2px solid #38bdf8;
+        }
+
+        textarea {
+            resize: vertical;
         }
 
         button {
-            background: #2563eb;
+            margin-top: 18px;
+            background: #0284c7;
             color: white;
-            padding: 12px 25px;
+            padding: 13px 28px;
             border: none;
+            border-radius: 6px;
             cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
         }
 
-        footer {
-            background: #172554;
-            color: white;
-            text-align: center;
-            padding: 20px;
+        button:hover {
+            background: #0369a1;
         }
+
+        #form-status {
+            margin-top: 15px;
+            color: #7dd3fc;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #111c32;
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #263650;
+            color: #94a3b8;
+        }
+
+        /* MOBILE RESPONSIVE DESIGN */
+
+        @media (max-width: 650px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+
+            .home h3 {
+                font-size: 17px;
+            }
+
+            section:not(.home) {
+                padding: 50px 6%;
+            }
+
+            .about-box, .contact-box {
+                padding: 22px;
+            }
+        }
+
     </style>
+
 </head>
 
 <body>
 
-<header>
-    <h1>Gokul Krishna</h1>
-    <p>ECE Student | Aspiring Software Developer</p>
-    <img src="https://placehold.co/150x150"
-         alt="Portfolio profile placeholder"
-         width="150">
-</header>
+    <!-- NAVIGATION -->
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+    <header>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        Hello! I am Gokul Krishna, an Electronics and
-        Communication Engineering student. I am interested
-        in web development, programming and IoT projects.
-        I enjoy learning new technologies and developing
-        practical projects.
-    </p>
-</section>
+        <div class="logo">GK Portfolio</div>
 
-<section id="skills">
-    <h2>My Skills</h2>
-    <ul>
-        <li>HTML</li>
-        <li>Python</li>
-        <li>Java</li>
-        <li>C Programming</li>
-        <li>IoT and ESP32</li>
-    </ul>
-</section>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-<section id="projects">
-    <h2>My Projects</h2>
+    </header>
 
-    <div class="projects">
 
-        <div class="card">
-            <h3>Smart Home Automation</h3>
-            <p>An IoT-based smart home project.</p>
+    <!-- HOME SECTION -->
+
+    <section class="home" id="home">
+
+        <div class="profile">
+
+            <div class="profile-img" role="img"
+                 aria-label="GK initials profile avatar">
+                GK
+            </div>
+
+            <h1>Hi, I'm Gokul Krishna</h1>
+
+            <h3>ECE Student | Aspiring Software Developer</h3>
+
+            <p>
+                Passionate about software development,
+                web technologies and Internet of Things.
+                I enjoy learning new technologies and
+                building practical solutions.
+            </p>
+
+            <a href="#about" class="btn">
+                Explore My Portfolio
+            </a>
+
         </div>
 
-        <div class="card">
-            <h3>Railway Management System</h3>
-            <p>A project to manage railway information.</p>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-box">
+
+            <p>
+                I am Gokul Krishna, an Electronics and
+                Communication Engineering student with
+                a strong interest in software development
+                and emerging technologies.
+
+                I have knowledge of HTML, Python, Java
+                and C programming. I am also interested
+                in Internet of Things projects and
+                ESP32-based hardware development.
+
+                My goal is to improve my programming
+                knowledge, gain practical experience
+                and develop useful technology solutions.
+            </p>
+
         </div>
 
-        <div class="card">
-            <h3>Portfolio Website</h3>
-            <p>A personal website created using HTML.</p>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML</div>
+
+            <div class="skill">CSS</div>
+
+            <div class="skill">Java</div>
+
+            <div class="skill">Python</div>
+
+            <div class="skill">C Programming</div>
+
+            <div class="skill">IoT</div>
+
+            <div class="skill">ESP32</div>
+
+            <div class="skill">GitHub</div>
+
         </div>
 
-    </div>
-</section>
-<section id="contact">
-    <h2>Contact Me</h2>
+    </section>
 
-    <form>
-        <label>Name:</label>
-        <input type="text" placeholder="Enter your name" required>
 
-        <label>Email:</label>
-        <input type="email" placeholder="Enter your email" required>
+    <!-- PROJECT SECTION -->
 
-        <label>Message:</label>
-        <textarea placeholder="Enter your message" rows="5"></textarea>
+    <section id="projects">
 
-        <button type="submit">Send Message</button>
-    </form>
-</section>
+        <h2 class="section-title">My Projects</h2>
 
-<footer>
-    <p>© 2026 Gokul Krishna | My Portfolio</p>
-</footer>
+        <div class="projects">
+
+            <article class="card">
+
+                <h3>Smart Home Automation</h3>
+
+                <p>
+                    An IoT-based smart home system using
+                    ESP32 to monitor environmental conditions
+                    and automate household appliances.
+                </p>
+
+                <span class="project-tag">
+                    ESP32 | IoT
+                </span>
+
+            </article>
+
+
+            <article class="card">
+
+                <h3>Railway Management System</h3>
+
+                <p>
+                    A software project focused on managing
+                    railway information and organizing
+                    passenger-related details.
+                </p>
+
+                <span class="project-tag">
+                    Software Development
+                </span>
+
+            </article>
+
+
+            <article class="card">
+
+                <h3>Personal Portfolio Website</h3>
+
+                <p>
+                    A responsive personal website created
+                    to showcase my education, technical
+                    skills and development projects.
+                </p>
+
+                <span class="project-tag">
+                    HTML | CSS
+                </span>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-box">
+
+            <form id="contact-form">
+
+                <label for="name">Your Name</label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <label for="email">Your Email</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="message">Your Message</label>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          placeholder="Write your message"
+                          required></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+                <p id="form-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Gokul Krishna.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed and Developed by GK</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const form = document.getElementById("contact-form");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            document.getElementById("form-status").textContent =
+                "Form validated successfully! Email delivery is not configured yet.";
+
+            form.reset();
+
+        });
+
+    </script>
 
 </body>
+
 </html>
