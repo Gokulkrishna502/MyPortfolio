@@ -4,34 +4,33 @@
 
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Personal portfolio of Gokul Krishna, ECE student and aspiring software developer.">
+        content="Gokul Krishna's professional portfolio showcasing software development, ECE skills and IoT projects.">
 
     <meta name="author" content="Gokul Krishna">
 
     <title>Gokul Krishna | Developer Portfolio</title>
 
-    <!-- Connect External CSS -->
+    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Fonts -->
+    <!-- Google Fonts: Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet">
+        rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- NAVIGATION BAR -->
+    <!-- HEADER AND NAVIGATION -->
 
-    <header>
-        <div class="logo">GK Portfolio</div>
+    <header class="header">
+
+        <a href="#home" class="logo">GK Portfolio</a>
 
         <nav aria-label="Main navigation">
             <a href="#home">Home</a>
@@ -40,215 +39,260 @@
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
+
     </header>
 
 
     <!-- HOME SECTION -->
 
-    <section class="home" id="home">
+    <main>
 
-        <div class="profile">
+        <section class="home" id="home">
 
-            <img
-                src="WhatsApp Image 2026-07-04 at 6.00.00 PM.jpeg"
-                alt="Gokul Krishna profile photograph"
-                class="profile-img">
+            <div class="profile">
 
-            <h1>Hi, I'm Gokul Krishna</h1>
+                <img
+                    src="WhatsApp Image 2026-07-04 at 6.00.00 PM.jpeg"
+                    alt="Gokul Krishna profile photograph"
+                    class="profile-img">
 
-            <h3>ECE Student | Aspiring Software Developer</h3>
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-            <p>
-                Passionate about software development,
-                web technologies and the Internet of Things.
-                I enjoy learning new technologies and
-                building practical solutions.
+                <h1>Hi, I'm <span>Gokul Krishna</span></h1>
+
+                <h2>ECE Student | Aspiring Software Developer</h2>
+
+                <p class="intro">
+                    Passionate about software development, web technologies
+                    and the Internet of Things. I enjoy exploring new
+                    technologies and developing practical solutions
+                    through programming and hardware projects.
+                </p>
+
+                <a href="#about" class="btn">
+                    Explore My Portfolio
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="section" id="about">
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-box">
+
+                <p>
+                    I am Gokul Krishna, an Electronics and Communication
+                    Engineering student with a strong interest in
+                    software development, web technologies and emerging
+                    innovations.
+
+                    I have knowledge of HTML, CSS, Java, Python and
+                    C programming. I am also interested in Internet
+                    of Things applications and ESP32-based hardware
+                    development.
+
+                    I enjoy working on practical projects, learning
+                    new technical concepts and improving my problem-solving
+                    abilities. My career goal is to become a skilled
+                    software developer and contribute to innovative
+                    technology solutions.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+
+        <section class="section" id="skills">
+
+            <h2 class="section-title">Technical Skills</h2>
+
+            <p class="section-subtitle">
+                Technologies and tools I am learning and working with.
             </p>
 
-            <a href="#about" class="btn">
-                Explore My Portfolio
-            </a>
+            <div class="skills-container">
 
-        </div>
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">Java</div>
+                <div class="skill">Python</div>
+                <div class="skill">C Programming</div>
+                <div class="skill">IoT</div>
+                <div class="skill">ESP32</div>
+                <div class="skill">GitHub</div>
 
-    </section>
+            </div>
+
+        </section>
 
 
-    <!-- ABOUT SECTION -->
+        <!-- PROJECTS SECTION -->
 
-    <section id="about">
+        <section class="section" id="projects">
 
-        <h2 class="section-title">About Me</h2>
+            <h2 class="section-title">My Projects</h2>
 
-        <div class="about-box">
-
-            <p>
-                I am Gokul Krishna, an Electronics and
-                Communication Engineering student with
-                a strong interest in software development
-                and emerging technologies.
-
-                I have knowledge of HTML, CSS, Python,
-                Java and C programming. I am also interested
-                in Internet of Things projects and
-                ESP32-based hardware development.
-
-                My goal is to improve my programming
-                knowledge, gain practical experience
-                and develop useful technology solutions.
+            <p class="section-subtitle">
+                Some of my academic and practical development projects.
             </p>
 
-        </div>
+            <div class="projects">
 
-    </section>
+                <article class="card">
 
+                    <div class="project-number">01</div>
 
-    <!-- SKILLS SECTION -->
+                    <h3>Smart Home Automation</h3>
 
-    <section id="skills">
+                    <p>
+                        An IoT-based smart home system using ESP32
+                        to monitor environmental conditions and
+                        automate household appliances.
+                    </p>
 
-        <h2 class="section-title">Technical Skills</h2>
+                    <div class="project-tags">
+                        <span>ESP32</span>
+                        <span>IoT</span>
+                    </div>
 
-        <div class="skills-container">
-
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">Java</div>
-            <div class="skill">Python</div>
-            <div class="skill">C Programming</div>
-            <div class="skill">IoT</div>
-            <div class="skill">ESP32</div>
-            <div class="skill">GitHub</div>
-
-        </div>
-
-    </section>
+                </article>
 
 
-    <!-- PROJECTS SECTION -->
+                <article class="card">
 
-    <section id="projects">
+                    <div class="project-number">02</div>
 
-        <h2 class="section-title">My Projects</h2>
+                    <h3>Railway Management System</h3>
 
-        <div class="projects">
+                    <p>
+                        A software development project designed
+                        to organize railway information and
+                        manage passenger-related details.
+                    </p>
 
-            <article class="card">
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Programming</span>
+                    </div>
 
-                <h3>Smart Home Automation</h3>
-
-                <p>
-                    An IoT-based smart home system using
-                    ESP32 to monitor environmental conditions
-                    and automate household appliances.
-                </p>
-
-                <span class="project-tag">
-                    ESP32 | IoT
-                </span>
-
-            </article>
+                </article>
 
 
-            <article class="card">
+                <article class="card">
 
-                <h3>Railway Management System</h3>
+                    <div class="project-number">03</div>
 
-                <p>
-                    A software project focused on managing
-                    railway information and organizing
-                    passenger-related details.
-                </p>
+                    <h3>Personal Portfolio Website</h3>
 
-                <span class="project-tag">
-                    Software Development
-                </span>
+                    <p>
+                        A responsive personal portfolio website
+                        developed to showcase my education,
+                        technical skills and projects.
+                    </p>
 
-            </article>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
 
+                </article>
 
-            <article class="card">
+            </div>
 
-                <h3>Personal Portfolio Website</h3>
-
-                <p>
-                    A responsive personal website created
-                    to showcase my education, technical
-                    skills and development projects.
-                </p>
-
-                <span class="project-tag">
-                    HTML | CSS
-                </span>
-
-            </article>
-
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- CONTACT SECTION -->
+        <!-- CONTACT SECTION -->
 
-    <section id="contact">
+        <section class="section" id="contact">
 
-        <h2 class="section-title">Contact Me</h2>
+            <h2 class="section-title">Contact Me</h2>
 
-        <div class="contact-box">
+            <p class="section-subtitle">
+                Feel free to contact me for professional opportunities
+                and project discussions.
+            </p>
 
-            <form id="contact-form">
+            <div class="contact-box">
 
-                <label for="name">Your Name</label>
+                <form id="contact-form">
 
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Enter your name"
-                    required>
+                    <div class="form-group">
 
-                <label for="email">Your Email</label>
+                        <label for="name">Your Name</label>
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            required>
 
-                <label for="message">Your Message</label>
+                    </div>
 
-                <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Write your message"
-                    required></textarea>
 
-                <button type="submit">
-                    Send Message
-                </button>
+                    <div class="form-group">
 
-                <p id="form-status"
-                   role="status"
-                   aria-live="polite"></p>
+                        <label for="email">Your Email</label>
 
-            </form>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required>
 
-        </div>
+                    </div>
 
-    </section>
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message"
+                            required></textarea>
+
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                    </button>
+
+                    <p id="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
 
 
     <!-- FOOTER -->
 
     <footer>
 
-        <p>
-            © 2026 Gokul Krishna. All Rights Reserved.
-        </p>
+        <p>© 2026 Gokul Krishna. All Rights Reserved.</p>
 
         <p>Designed and Developed by GK</p>
+
+        <a href="#home">Back to Top ↑</a>
 
     </footer>
 
@@ -263,8 +307,10 @@
 
             event.preventDefault();
 
-            document.getElementById("form-status").textContent =
-                "Thank you! Your form has been validated. Email delivery is not configured yet.";
+            const status = document.getElementById("form-status");
+
+            status.textContent =
+                "Thank you! Your form has been validated successfully. Email delivery is not configured yet.";
 
             form.reset();
 
