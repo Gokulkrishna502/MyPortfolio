@@ -4,12 +4,18 @@
 
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Personal portfolio of Gokul Krishna, ECE student and aspiring software developer.">
 
     <title>Gokul Krishna | Developer Portfolio</title>
 
     <style>
+
+        /* BASIC SETTINGS */
 
         * {
             margin: 0;
@@ -25,7 +31,7 @@
             line-height: 1.7;
         }
 
-        /* NAVIGATION */
+        /* NAVIGATION BAR */
 
         header {
             background: #111c32;
@@ -36,6 +42,7 @@
             position: sticky;
             top: 0;
             z-index: 100;
+            border-bottom: 1px solid #263650;
         }
 
         .logo {
@@ -52,6 +59,7 @@
         nav a {
             color: white;
             text-decoration: none;
+            font-size: 15px;
             transition: 0.3s;
         }
 
@@ -59,7 +67,7 @@
             color: #38bdf8;
         }
 
-        /* HOME */
+        /* HOME SECTION */
 
         .home {
             min-height: 85vh;
@@ -68,6 +76,7 @@
             align-items: center;
             text-align: center;
             padding: 60px 20px;
+
             background: radial-gradient(
                 circle at top,
                 #1e3a8a,
@@ -79,14 +88,17 @@
             max-width: 750px;
         }
 
+        /* PROFILE IMAGE - REDUCED SIZE */
+
         .profile-img {
-            width: 160px;
-            height: 160px;
+            width: 110px;
+            height: 110px;
             border-radius: 50%;
             object-fit: cover;
-            border: 5px solid #38bdf8;
-            margin-bottom: 25px;
-            box-shadow: 0 0 25px #0284c7;
+            object-position: center;
+            border: 3px solid #38bdf8;
+            margin-bottom: 20px;
+            box-shadow: 0 0 15px #0284c7;
         }
 
         .home h1 {
@@ -126,6 +138,7 @@
 
         section:not(.home) {
             padding: 75px 10%;
+            scroll-margin-top: 75px;
         }
 
         .section-title {
@@ -135,7 +148,7 @@
             margin-bottom: 35px;
         }
 
-        /* ABOUT */
+        /* ABOUT SECTION */
 
         .about-box {
             max-width: 850px;
@@ -151,7 +164,7 @@
             text-align: justify;
         }
 
-        /* SKILLS */
+        /* SKILLS SECTION */
 
         .skills-container {
             display: flex;
@@ -163,6 +176,7 @@
         .skill {
             background: #172337;
             border: 1px solid #334155;
+            color: #e2e8f0;
             padding: 18px 30px;
             border-radius: 8px;
             font-weight: bold;
@@ -174,7 +188,7 @@
             transform: translateY(-5px);
         }
 
-        /* PROJECTS */
+        /* PROJECT SECTION */
 
         .projects {
             display: grid;
@@ -215,7 +229,7 @@
             font-size: 12px;
         }
 
-        /* CONTACT */
+        /* CONTACT SECTION */
 
         .contact-box {
             max-width: 600px;
@@ -240,6 +254,10 @@
             border: 1px solid #475569;
             border-radius: 6px;
             font-family: Arial, sans-serif;
+        }
+
+        input:focus, textarea:focus {
+            outline: 2px solid #38bdf8;
         }
 
         textarea {
@@ -273,6 +291,7 @@
             background: #111c32;
             text-align: center;
             padding: 25px;
+            border-top: 1px solid #263650;
             color: #94a3b8;
         }
 
@@ -295,6 +314,10 @@
                 font-size: 32px;
             }
 
+            .home h3 {
+                font-size: 17px;
+            }
+
             section:not(.home) {
                 padding: 50px 6%;
             }
@@ -303,6 +326,7 @@
             .contact-box {
                 padding: 22px;
             }
+
         }
 
     </style>
@@ -318,11 +342,17 @@
         <div class="logo">GK Portfolio</div>
 
         <nav aria-label="Main navigation">
+
             <a href="#home">Home</a>
+
             <a href="#about">About</a>
+
             <a href="#skills">Skills</a>
+
             <a href="#projects">Projects</a>
+
             <a href="#contact">Contact</a>
+
         </nav>
 
     </header>
@@ -334,12 +364,10 @@
 
         <div class="profile">
 
-            <!-- PERSONAL PROFILE IMAGE -->
-
             <img
                 src="WhatsApp Image 2026-07-04 at 6.00.00 PM.jpeg"
                 alt="Gokul Krishna profile photograph"
-                class="WhatsApp Image 2026-07-04 at 6.00.00 PM.jpeg">
+                class="profile-img">
 
             <h1>Hi, I'm Gokul Krishna</h1>
 
@@ -401,12 +429,19 @@
         <div class="skills-container">
 
             <div class="skill">HTML</div>
+
             <div class="skill">CSS</div>
+
             <div class="skill">Java</div>
+
             <div class="skill">Python</div>
+
             <div class="skill">C Programming</div>
+
             <div class="skill">IoT</div>
+
             <div class="skill">ESP32</div>
+
             <div class="skill">GitHub</div>
 
         </div>
@@ -438,6 +473,7 @@
 
             </article>
 
+
             <article class="card">
 
                 <h3>Railway Management System</h3>
@@ -453,6 +489,7 @@
                 </span>
 
             </article>
+
 
             <article class="card">
 
